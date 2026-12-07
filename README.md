@@ -32,19 +32,35 @@ Code and plots of the submissions to the [#tidytuesday](https://github.com/rford
 
 ### Highlights (click on image to go to code): <br>
 ---
-<div class="row"> 
-  <div class="column">
-	<a href="2021/2021-week8"><img src="2021/2021-week8/plots/employed.png"></a>
-	<a href="2022/2022-week_12"><img src="2022/2022-week_12/plots/babynames-VC.png"></a>
-	<a href="2022/2022-week20"><img src="2022/2022-week_20/plots/eurovision.png"></a>
-  	<a href="2020/2020-week31"><img src="2020/2020-week31/plots/penguins.png"></a>
-	<a href="2020/2020-week15"><img src="2020/2020-week15/plots/tour-de-france.png"></a>
-	<a href="2023/2023-week_45"><img src="2023/2023-week_45/plots/house.png"></a>
-  	<a href="2020/2020-week08"><img src="2020/2020-week08/plots/food-consumption.png"></a>
-	<a href="2019/2019-week-51"><img src="2019/2019-week-51/plots/dog-friendliness.png"></a>
-	<a href="2023/2023-week_20"><img src="2023/2023-week_20/plots/tornados.png"></a>
-	<a href="2019/2019-week-33"><img src="2019/2019-week-33/emperors_table.png"></a>
-	<a href="2019/2019-week-32"><img src="2019/2019-week-32/bob_ross.png"></a>
-	<a href="2019/2019-week-23"><img src="2019/2019-week-23/ramen.png"></a>
-  </div>
-</div>
+<table>
+<tr>
+<td width="33%"><a href="2026/2026-week_27"><img src="2026/2026-week_27/plots/wreck_inventory.png"></a></td>
+<td width="33%"><a href="2026/2026-week_03"><img src="2026/2026-week_03/plots/africa_languages.png"></a></td>
+<td width="33%"><a href="2025/2025-week_19"><img src="2025/2025-week_19/plots/nsf_terminations.png"></a></td>
+</tr>
+<tr>
+<td width="33%"><a href="2024/2024-week_51"><img src="2024/2024-week_51/plots/spells.png"></a></td>
+<td width="33%"><a href="2024/2024-week_50"><img src="2024/2024-week_50/plots/parfumo.png"></a></td>
+<td width="33%"><a href="2024/2024-week_40"><img src="2024/2024-week_40/plots/chess.png"></a></td>
+</tr>
+<tr>
+<td width="33%"><a href="2023/2023-week_45"><img src="2023/2023-week_45/plots/house.png"></a></td>
+<td width="33%"><a href="2023/2023-week_20"><img src="2023/2023-week_20/plots/tornados.png"></a></td>
+<td width="33%"><a href="2022/2022-week_20"><img src="2022/2022-week_20/plots/eurovision.png"></a></td>
+</tr>
+<tr>
+<td width="33%"><a href="2022/2022-week_12"><img src="2022/2022-week_12/plots/babynames-VC.png"></a></td>
+<td width="33%"><a href="2021/2021-week8"><img src="2021/2021-week8/plots/employed.png"></a></td>
+<td width="33%"><a href="2020/2020-week31"><img src="2020/2020-week31/plots/penguins.png"></a></td>
+</tr>
+<tr>
+<td width="33%"><a href="2020/2020-week15"><img src="2020/2020-week15/plots/tour-de-france.png"></a></td>
+<td width="33%"><a href="2020/2020-week08"><img src="2020/2020-week08/plots/food-consumption.png"></a></td>
+<td width="33%"><a href="2019/2019-week-51"><img src="2019/2019-week-51/plots/dog-friendliness.png"></a></td>
+</tr>
+<tr>
+<td width="33%"><a href="2019/2019-week-33"><img src="2019/2019-week-33/emperors_table.png"></a></td>
+<td width="33%"><a href="2019/2019-week-32"><img src="2019/2019-week-32/bob_ross.png"></a></td>
+<td width="33%"><a href="2019/2019-week-23"><img src="2019/2019-week-23/ramen.png"></a></td>
+</tr>
+</table>
